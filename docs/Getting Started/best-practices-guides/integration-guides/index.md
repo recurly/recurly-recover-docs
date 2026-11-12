@@ -8,6 +8,7 @@ hidden: false
 link:
   new_tab: false
 metadata:
+  title: Recurly Recover | Integration and Testing Guides
   robots: index
 ---
 <div class="rp-page">
