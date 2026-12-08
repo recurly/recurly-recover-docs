@@ -756,7 +756,9 @@ components:
     dunning_campaign_id:
       name: dunning_campaign_id
       in: path
-      description: Dunning Campaign ID, e.g. `e28zov4fw0v2`.
+      description: >-
+        Dunning Campaign ID or code. For ID no prefix is used e.g.
+        `e28zov4fw0v2`. For code use prefix `code-`, e.g. `code-bob`.
       required: true
       schema:
         type: string
