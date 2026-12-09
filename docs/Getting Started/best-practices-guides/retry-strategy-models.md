@@ -24,10 +24,10 @@ metadata:
 
 By default, Recurly's retry logic takes its cues from the card networks themselves. We distinguish hard declines (never retried) from soft declines (retry-eligible) to decide whether and when a retry is likely to succeed. This protects your account health with card networks and acquirers, lowering the risk of retry-limit penalties or fraud-pattern flags.
 
-The default strategy is built for sustainable, long-term recovery. The more aggressive strategy is for merchants who prioritize maximum recovery over long-term account health — Recurly can enable it on request. It can recover more revenue in the short term, but it shifts risk to you, including potential network penalties and degraded approval rates over time.
+The default strategy is built for sustainable, long-term recovery. The more aggressive strategy is for merchants who prioritize recovery over long-term account health. It can recover more revenue in the short term, but it shifts risk to you, including potential network penalties and degraded approval rates over time.
 
 <div class="rp-callout rp-callout-note">
-  <div><strong><i class="fa-solid fa-circle-info" aria-hidden="true"></i> Note</strong>Both strategies produce identical results on short dunning windows of under 20 days. Whichever you choose, we recommend a dunning window of 27 days or longer to give each invoice the best chance of recovery.</div>
+  <div><strong><i class="fa-solid fa-circle-info" aria-hidden="true"></i> Note</strong>Both the default and maximum recovery strategies produce identical results on short dunning windows of under 20 days. Whichever you choose, we recommend a dunning window of 27 days or longer to give each invoice the best chance of recovery.</div>
 </div>
 
 # Default retry strategy (recommended)
