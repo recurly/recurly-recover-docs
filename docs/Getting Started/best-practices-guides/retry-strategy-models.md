@@ -11,7 +11,7 @@ metadata:
   robots: index
 ---
 <div class="rp-page">
-  <div class="rp-overview">Recurly Recover offers four retry strategies: a default, network-informed model built for sustainable recovery, and three other opt-in models: fast standard model, cost-effective model and a maximum recovery model, that trades long-term account health for short-term revenue. Here's how each one works and when to use it.</div>
+  <div class="rp-overview">Recurly Recover offers four retry strategies: a default, network-informed model built for sustainable recovery, and three other opt-in models - fast standard model, cost-effective model and a maximum recovery model, that trades long-term account health for short-term revenue. Here's how each one works and when to use it.</div>
   <div class="rp-plan"><i class="fa-solid fa-key" aria-hidden="true"></i> Available on all Recurly plans</div>
   <div class="rp-toc">
     <a class="rp-toc-pill" href="#overview"><span class="rp-toc-num">1</span>Overview</a>
@@ -24,9 +24,9 @@ metadata:
 
 # Overview
 
-By default, Recurly's retry logic takes its cues from the card networks themselves. We distinguish hard declines (never retried) from soft declines (retry-eligible) to decide whether and when a retry is likely to succeed. This protects your account health with card networks and acquirers, lowering the risk of retry-limit penalties or fraud-pattern flags.
+By default, Recurly's retry logic takes its cues from the card networks themselves. This protects your account health with card networks and acquirers, lowering the risk of retry-limit penalties or fraud-pattern flags.
 
-The default strategy is built for sustainable, long-term recovery. The more aggressive strategy is for merchants who prioritize recovery over long-term account health. It can recover more revenue in the short term, but it shifts risk to you, including potential network penalties and degraded approval rates over time.
+The default strategy is built for sustainable, long-term recovery. The other opt-in strategies are for merchants who prioritize recovery over long-term account health. They can recover more revenue in the short term, but it shifts risk to you, including potential network penalties and degraded approval rates over time.
 
 <div class="rp-callout rp-callout-note">
   <div><strong><i class="fa-solid fa-circle-info" aria-hidden="true"></i> Note</strong>Both the default and maximum recovery strategies produce identical results on short dunning windows of under 20 days. Whichever you choose, we recommend a dunning window of 27 days or longer to give each invoice the best chance of recovery.</div>
@@ -41,7 +41,6 @@ Recurly's default retry strategy is gateway- and network-informed, and it uses R
 <ul class="rp-list">
   <li>Recovers around 98% of the invoices the aggressive model could collect</li>
   <li>Lowers the risk of retry-limit violations and network penalties — Visa and Mastercard both run excessive-retry programs that can trigger fines or account review</li>
-  <li>Targets retries using network signals (merchant advice codes, network codes, and decline codes) alongside hard and soft decline classifications, so attempts concentrate where they're likely to succeed</li>
   <li>Preserves a healthier decline-to-approval ratio with acquirers over time</li>
   <li>Reduces the appearance of testing or fraud-like behavior to card issuers</li>
 </ul>
@@ -111,13 +110,12 @@ Retry counts are not otherwise reduced. Everything the default would retry, cost
 
 # Maximum recovery strategy (opt-in)
 
-The aggressive strategy casts a wider net, retrying transactions the default model would skip. It's opt-in and enabled by Recurly on request.
+The Maximum Recovery strategy does an intelligent retry daily, up to a maximum number of days in the retry window or 60, whichever is less.
 
 ### Pros
 
 <ul class="rp-list">
-  <li>Retries against a broader set of decline codes, attempting transactions the default model won't</li>
-  <li>Recovers up to an additional 2% of invoices the default strategy can't reach — worth it when maximizing churn reduction outweighs the risks below</li>
+  <li>Retries much more frequently (daily) than the Standard strategy, thus increasing recovery rate and recovered revenue</li>
 </ul>
 
 ### Cons
