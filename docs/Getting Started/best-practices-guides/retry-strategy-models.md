@@ -1,8 +1,8 @@
 ---
 title: Retry strategy models
 excerpt: >-
-  Compare Recurly Recover's default and aggressive retry strategies, including
-  the recovery, risk, and account-health trade-offs of each.
+  Compare Recurly Recover's default and other retry strategies, including the
+  recovery, risk, and account-health trade-offs of each.
 deprecated: false
 hidden: false
 link:
@@ -11,22 +11,21 @@ metadata:
   robots: index
 ---
 <div class="rp-page">
-  <div class="rp-overview">Recurly Recover offers four retry strategies: a default, network-informed model built for sustainable recovery, and three other opt-in models - fast standard model, cost-effective model and a maximum recovery model, that trades long-term account health for short-term revenue. Here's how each one works and when to use it.</div>
+  <div class="rp-overview">Recurly Recover offers four retry strategies: a default, network-informed model built for sustainable recovery, and three other opt-in models - fast standard model, cost-effective model and a maximum recovery model, which trade long-term account health for short-term revenue. Here's how each one works and when to use it.</div>
   <div class="rp-plan"><i class="fa-solid fa-key" aria-hidden="true"></i> Available on all Recurly plans</div>
   <div class="rp-toc">
-    <a class="rp-toc-pill" href="#overview"><span class="rp-toc-num">1</span>Overview</a>
-    <a class="rp-toc-pill" href="#default-retry-strategy-recommended"><span class="rp-toc-num">2</span>Default retry strategy</a>
-    <a class="rp-toc-pill" href="#aggressive-retry-strategy-opt-in"><span class="rp-toc-num">3</span>Fast standard strategy</a>
-<a class="rp-toc-pill" href="#aggressive-retry-strategy-opt-in"><span class="rp-toc-num">4</span>Cost-effective strategy</a>
-<a class="rp-toc-pill" href="#aggressive-retry-strategy-opt-in"><span class="rp-toc-num">5</span>Maximum recovery strategy</a>
-  </div>
+  <a class="rp-toc-pill" href="#overview"><span class="rp-toc-num">1</span>Overview</a>
+  <a class="rp-toc-pill" href="#default-retry-strategy-recommended"><span class="rp-toc-num">2</span>Default retry strategy</a>
+  <a class="rp-toc-pill" href="#fast-standard-strategy-opt-in"><span class="rp-toc-num">3</span>Fast standard strategy</a>
+  <a class="rp-toc-pill" href="#cost-effective-strategy-opt-in"><span class="rp-toc-num">4</span>Cost-effective strategy</a>
+  <a class="rp-toc-pill" href="#maximum-recovery-strategy-opt-in"><span class="rp-toc-num">5</span>Maximum recovery strategy</a>
 </div>
 
 # Overview
 
 By default, Recurly's retry logic takes its cues from the card networks themselves. This protects your account health with card networks and acquirers, lowering the risk of retry-limit penalties or fraud-pattern flags.
 
-The default strategy is built for sustainable, long-term recovery. The other opt-in strategies are for merchants who prioritize recovery over long-term account health. They can recover more revenue in the short term, but it shifts risk to you, including potential network penalties and degraded approval rates over time.
+The default strategy is built for sustainable, long-term recovery. The other opt-in strategies are for merchants who prioritize recovery over long-term account health. They can recover more revenue in the short term, but shifts risk to you, including potential network penalties and degraded approval rates over time.
 
 <div class="rp-callout rp-callout-note">
   <div><strong><i class="fa-solid fa-circle-info" aria-hidden="true"></i> Note</strong>Both the default and maximum recovery strategies produce identical results on short dunning windows of under 20 days. Whichever you choose, we recommend a dunning window of 27 days or longer to give each invoice the best chance of recovery.</div>
@@ -94,7 +93,7 @@ Retry counts are not otherwise reduced. Everything the default would retry, cost
 ### Pros
 
 <ul class="rp-list">
-  <li>RReduces gateway and transaction fees by eliminating retries that are statistically unlikely to succeed, directly lowering the cost of recovery
+  <li>Reduces gateway and transaction fees by eliminating retries that are statistically unlikely to succeed, directly lowering the cost of recovery
 </li>
   <li>Keeps the default strategy’s recovery behavior for invoices and BINs where retries perform well
 </li>
