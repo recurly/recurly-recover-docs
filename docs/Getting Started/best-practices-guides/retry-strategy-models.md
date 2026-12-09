@@ -51,7 +51,7 @@ Recurly's default retry strategy is gateway- and network-informed, and it uses R
   <li>Slightly lower overall recovery rate</li>
 </ul>
 
-# Aggressive retry strategy (opt-in)
+# Maximum recovery strategy (opt-in)
 
 The aggressive strategy casts a wider net, retrying transactions the default model would skip. It's opt-in and enabled by Recurly on request.
 
