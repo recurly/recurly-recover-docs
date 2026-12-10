@@ -78,9 +78,9 @@ Same recovery engine as the default strategy: Intelligent Retries timing and net
   <li>Attempts clustered into the first days mean more declines in a shorter span, which can mean more issuer alerts to customers in that period. </li>
 </ul>
 
-# Cost effective strategy (opt-in)
+# Cost-effective strategy (opt-in)
 
-For merchants focused on lowering retry costs. Cost effective applies the default strategy and adds two cost-saving thresholds that skip the retries least likely to succeed.
+For merchants focused on lowering retry costs. Cost-effective applies the default strategy and adds two cost-saving thresholds that skip the retries least likely to succeed.
 
 ### How it works
 
