@@ -11,7 +11,7 @@ metadata:
   robots: index
 ---
 <div class="rp-page">
-  <div class="rp-overview">Recurly Recover offers four retry strategies: a default, network-informed model built for sustainable recovery, and three other opt-in models - fast standard model, cost-effective model and a maximum recovery model, which trade long-term account health for short-term revenue. Here's how each one works and when to use it.</div>
+  <div class="rp-overview">Recurly Recover offers four retry strategies: a default, network-informed model built for sustainable recovery, and three other opt-in models - fast standard model, cost-effective model and a maximum recovery model. Here's how each one works and when to use it.</div>
   <div class="rp-plan"><i class="fa-solid fa-key" aria-hidden="true"></i> Available on all Recurly plans</div>
   <div class="rp-toc">
   <a class="rp-toc-pill" href="#overview"><span class="rp-toc-num">1</span>Overview</a>
@@ -25,7 +25,7 @@ metadata:
 
 By default, Recurly's retry logic takes its cues from the card networks themselves. This protects your account health with card networks and acquirers, lowering the risk of retry-limit penalties or fraud-pattern flags.
 
-The default strategy is built for sustainable, long-term recovery. The other opt-in strategies are for merchants who prioritize recovery over long-term account health. They can recover more revenue in the short term, but shifts risk to you, including potential network penalties and degraded approval rates over time.
+The default strategy is built for sustainable, long-term recovery. The other opt-in strategies are for merchants who want to optimize for their specific business goals, such as recovering revenue faster, increase ROI by decreasing gateways fees or prioritize recovery over long-term account health.&#x20;
 
 <div class="rp-callout rp-callout-note">
   <div><strong><i class="fa-solid fa-circle-info" aria-hidden="true"></i> Note</strong>Both the default and maximum recovery strategies produce identical results on short dunning windows of under 20 days. Whichever you choose, we recommend a dunning window of 27 days or longer to give each invoice the best chance of recovery.</div>
@@ -33,12 +33,12 @@ The default strategy is built for sustainable, long-term recovery. The other opt
 
 # Default retry strategy (recommended)
 
-Recurly's default retry strategy is gateway- and network-informed, and it uses Recurly's Intelligent Retries machine learning algorithm to time each attempt.
+Recurly's default retry strategy is gateway and network-informed, and it uses Recurly's Intelligent Retries machine learning algorithm to time each attempt.
 
 ### Pros
 
 <ul class="rp-list">
-  <li>Recovers around 98% of the invoices the aggressive model could collect</li>
+  <li>Recovers around 98% of the invoices the maximum recovery model could collect</li>
   <li>Lowers the risk of retry-limit violations and network penalties — Visa and Mastercard both run excessive-retry programs that can trigger fines or account review</li>
   <li>Preserves a healthier decline-to-approval ratio with acquirers over time</li>
   <li>Reduces the appearance of testing or fraud-like behavior to card issuers</li>
@@ -53,7 +53,7 @@ Recurly's default retry strategy is gateway- and network-informed, and it uses R
 
 # Fast standard strategy (opt-in)
 
-For merchants who want to recover faster without changing your risk profile. Fast standard applies the same intelligent, network-informed retries as the default, concentrated into the first days of the dunning window, so it tends to recover the same total, sooner.
+For merchants who want to recover faster without changing their risk profile. Fast standard applies the same intelligent, network-informed retries as the default, concentrated into the first days of the dunning window, so it tends to recover the same total, sooner.
 
 ### How it works
 
@@ -75,12 +75,12 @@ Same recovery engine as the default strategy: Intelligent Retries timing and net
 
 <ul class="rp-list">
   <li>Front-loading incurs slightly more gateway and transaction fees since stacking attempts earlier in the window may lead to more overall attempts on average</li>
-  <li>Attempts clustered into the first days mean more declines in a shorter span, which can mean more issuer alerts to customers in that period. (flag: inferred, confirm before shipping)</li>
+  <li>Attempts clustered into the first days mean more declines in a shorter span, which can mean more issuer alerts to customers in that period. </li>
 </ul>
 
-# Cost-effective strategy (opt-in)
+# Cost effective strategy (opt-in)
 
-For merchants focused on lowering retry costs. Cost-effective applies the default strategy and adds two cost-saving thresholds that skip the retries least likely to succeed.
+For merchants focused on lowering retry costs. Cost effective applies the default strategy and adds two cost-saving thresholds that skip the retries least likely to succeed.
 
 ### How it works
 
@@ -109,7 +109,7 @@ Retry counts are not otherwise reduced. Everything the default would retry, cost
 
 # Maximum recovery strategy (opt-in)
 
-The Maximum Recovery strategy does an intelligent retry daily, up to a maximum number of days in the retry window or 60, whichever is less.
+The Maximum Recovery strategy does an intelligent retry daily, up to the number of days in the retry window or 60, whichever is less.
 
 ### Pros
 
